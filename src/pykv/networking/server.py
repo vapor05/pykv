@@ -43,5 +43,3 @@ class Server:
             logger.debug(f"closing {conn}")
             self._sel.unregister(conn)
             conn.close()
-
-

@@ -1,0 +1,2 @@
+class PyKvException(Exception):
+    pass
